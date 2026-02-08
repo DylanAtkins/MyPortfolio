@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dylan Atkins | Front End Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">MY PORTFOLIO '26</div>
+        
+        <ul class="nav-links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="contact-btn">Contact</a></li>
+        </ul>
+
+        <div class="hamburger" aria-label="Menu" role="button" aria-controls="mobile-menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu-overlay">
+            <ul class="mobile-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-left">
+            <div class="hero-text-container">
+                <h1 class="kinetic-text" data-speed="2">FRONT</h1>
+                <h1 class="kinetic-text" data-speed="-2">END</h1>
+                <h1 class="kinetic-text" data-speed="1">DEV.</h1>
+            </div>
+            <div class="hero-sub">
+                <p>Building digital experiences with<br>performance & precision.</p>
+                <div class="scroll-indicator">↓ SCROLL</div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="profile-card">
+                <div class="image-wrapper">
+                    <img src="headshot.webp" alt="Dylan Atkins" class="profile-img">
+                </div>
+                <div class="greeting">
+                    <span class="wave">👋</span>
+                    <p>Hi! My name is<br><strong>Dylan Atkins</strong></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="work" class="work-section">
+        <div class="section-header">
+            <h2>SELECTED WORK</h2>
+            <span class="line"></span>
+            <p>(03)</p>
+        </div>
+
+        <div class="project-list">
+            
+            <article class="project-card">
+                <div class="project-info">
+                    <span class="project-id">01 / SYSTEM ARCHITECTURE</span>
+                    <h3>Room Booking System</h3>
+                    <p class="project-desc">A booking system featuring role-based access control and a custom invitation engine.</p>
+                    
+                    <div class="lighthouse-wrapper">
+                        <div class="score-group">
+                            <span class="device-label">DESKTOP</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="96"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="90"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-group">
+                            <span class="device-label">MOBILE</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="87"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="96"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="90"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-verification">
+                            Verified by <a href="https://pagespeed.web.dev/analysis/https-sacapbookings-onrender-com/c4ajfh8kul?form_factor=desktop" target="_blank">pagespeed.web.dev ↗</a>
+                        </div>
+                    </div>
+                    <div class="links">
+                        <a href="https://sacapbookings.onrender.com/" target="_blank" class="btn-link">Live Demo ↗</a>
+                        <a href="https://github.com/DylanAtkins/MyBooking" target="_blank" class="btn-link">View Repository ↗</a>
+                    </div>
+                </div>
+                <a href="https://sacapbookings.onrender.com/" target="_blank" class="project-visual-link">
+                    <div class="project-visual">
+                        <img src="bookings.webp" alt="SACAP Bookings Interface" class="project-img">
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card reverse">
+                <div class="project-info">
+                    <span class="project-id">02 / E-COMMERCE UX</span>
+                    <h3>AURA Jewelry Box</h3>
+                    <p class="project-desc">A responsive e-commerce experience focusing on data persistence. Features a 'Wishlist' system using LocalStorage.</p>
+                    
+                    <div class="lighthouse-wrapper">
+                        <div class="score-group">
+                            <span class="device-label">DESKTOP</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="98"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-group">
+                            <span class="device-label">MOBILE</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="91"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-verification">
+                            Verified by <a href="https://pagespeed.web.dev/analysis/https-www-aurasjewelrybox-com/se7gqo03lx?form_factor=desktop" target="_blank">pagespeed.web.dev ↗</a>
+                        </div>
+                    </div>
+                    <div class="links">
+                        <a href="https://www.aurasjewelrybox.com/" target="_blank" class="btn-link">Live Demo ↗</a>
+                        <a href="https://github.com/DylanAtkins/aura-jewelry-store/tree/main" target="_blank" class="btn-link">View Repository ↗</a>
+                    </div>
+                </div>
+                <a href="https://www.aurasjewelrybox.com/" target="_blank" class="project-visual-link">
+                    <div class="project-visual">
+                        <img src="aura.webp" alt="AURA Jewelry Box Interface" class="project-img">
+                    </div>
+                </a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-info">
+                    <span class="project-id">03 / CLIENT OPTIMIZATION</span>
+                    <h3>Solomon Psychometry</h3>
+                    <p class="project-desc">Real client work optimized for speed. Achieved high Lighthouse scores through critical CSS and asset optimization.</p>
+                    
+                    <div class="lighthouse-wrapper">
+                        <div class="score-group">
+                            <span class="device-label">DESKTOP</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="98"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="94"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-group">
+                            <span class="device-label">MOBILE</span>
+                            <div class="score-grid">
+                                <div class="score-item"><div class="score-circle" data-score="99"><span class="score-number">0</span></div><span class="score-label">Performance</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="96"><span class="score-number">0</span></div><span class="score-label">Accessibility</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">Best Practices</span></div>
+                                <div class="score-item"><div class="score-circle" data-score="100"><span class="score-number">0</span></div><span class="score-label">SEO</span></div>
+                            </div>
+                        </div>
+                        <div class="score-verification">
+                            Verified by <a href="https://pagespeed.web.dev/analysis/https-solomon-psychometry-onrender-com/c4inwb1eyi?form_factor=desktop" target="_blank">pagespeed.web.dev ↗</a>
+                        </div>
+                    </div>
+                    <div class="links">
+                        <a href="https://solomon-psychometry.onrender.com/" target="_blank" class="btn-link">Live Demo ↗</a>
+                        <a href="https://github.com/DylanAtkins/solomonpsychometry" target="_blank" class="btn-link">View Repository ↗</a>
+                    </div>
+                </div>
+                <a href="https://solomon-psychometry.onrender.com/" target="_blank" class="project-visual-link">
+                    <div class="project-visual">
+                        <img src="solomon.webp" alt="Solomon Psychometry Interface" class="project-img">
+                    </div>
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="section-header">
+            <h2>TECHNICAL ARSENAL</h2>
+            <span class="line"></span>
+            <p>(DATA)</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skills-category">
+                <h3 class="category-title">CORE DEVELOPMENT</h3>
+                <div class="skill-row"><span class="skill-name">HTML5</span><span class="skill-time">4 Years</span></div>
+                <div class="skill-row"><span class="skill-name">CSS3</span><span class="skill-time">4 Years</span></div>
+                <div class="skill-row"><span class="skill-name">JavaScript (ES6+)</span><span class="skill-time">4 Years</span></div>
+                <div class="skill-row"><span class="skill-name">React.js</span><span class="skill-time">1 Year</span></div>
+                <div class="skill-row"><span class="skill-name">Node.js</span><span class="skill-time">1 Year</span></div>
+            </div>
+
+            <div class="skills-category">
+                <h3 class="category-title">ECOSYSTEM & TOOLS</h3>
+                <div class="skill-row"><span class="skill-name">VS Code</span><span class="skill-time">4 Years</span></div>
+                <div class="skill-row"><span class="skill-name">Git / GitHub</span><span class="skill-time">4 Years</span></div>
+                <div class="skill-row"><span class="skill-name">Framer Motion</span><span class="skill-time">1 Year</span></div>
+                <div class="skill-row"><span class="skill-name">Lighthouse</span><span class="skill-time">1 Year</span></div>
+                <div class="skill-row"><span class="skill-name">Spline</span><span class="skill-time">1 Year</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h2>Let's build something<br>clean & efficient.</h2>
+            <div class="socials">
+                <a href="https://www.linkedin.com/in/dylanatkins0/">LINKEDIN</a>
+                <a href="mailto:dylanatkins73@gmail.com">EMAIL</a>
+            </div>
+            <p class="copyright">© 2026. Code by Dylan Atkins.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
